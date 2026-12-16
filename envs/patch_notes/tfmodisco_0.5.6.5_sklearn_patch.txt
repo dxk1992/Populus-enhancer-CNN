@@ -1,0 +1,11 @@
+Patched TF-MoDISco 0.5.6.5 for compatibility with scikit-learn >=0.24.
+
+Original:
+from sklearn.neighbors.kde import KernelDensity
+
+Modified:
+from sklearn.neighbors import KernelDensity
+
+Patched files:
+modisco/util.py
+modisco/coordproducers.py

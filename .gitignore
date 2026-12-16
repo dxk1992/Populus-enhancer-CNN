@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+logs/
+results/
+input/ref/
+input/motif/
+input/dl_input/
+input/dl_input_leave_one_chr_out/
+*.pt
+*.h5
+*.npz
+
+input/peak/
+input/cluster/

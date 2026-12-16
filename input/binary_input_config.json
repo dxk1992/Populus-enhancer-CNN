@@ -1,0 +1,18 @@
+{
+  "window_size": 500,
+  "augment_extend": 100,
+  "stride": 50,
+  "n_inactive": 3000,
+  "distal_cutoff": 1000,
+  "seed": 123,
+  "classification": "binary",
+  "positive_class": "Enhancer-like",
+  "negative_class": "Inactive distal intergenic regions",
+  "positive_label": 1,
+  "negative_label": 0,
+  "formal_positive_regions": 5202,
+  "formal_negative_regions": 2585,
+  "formal_windows": 32647,
+  "n_chromosomes": 19,
+  "coordinate_system": "0-based half-open"
+}
